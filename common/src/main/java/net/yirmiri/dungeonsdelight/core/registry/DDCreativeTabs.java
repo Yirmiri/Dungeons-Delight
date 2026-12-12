@@ -103,6 +103,7 @@ public class DDCreativeTabs {
                         entry.accept(DDItems.TARO_MILK_TEA.get());
                         entry.accept(DDItems.BLACK_APPLE.get());
                         entry.accept(DDItems.BUBBLEGUNK.get());
+                        entry.accept(DDItems.PUTRESCE_BUCKET.get());
                         entry.accept(DDItems.RANCID_REDUCTION.get());
 
                         //SCULK

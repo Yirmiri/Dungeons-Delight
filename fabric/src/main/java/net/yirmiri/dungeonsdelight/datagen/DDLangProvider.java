@@ -232,6 +232,7 @@ public class DDLangProvider extends FabricLanguageProvider {
         addWithYT(build, DDItems.FOUL_FEAST.get(), "Foul Feast", "It's too gross to even look at. A bizarre smell issues forth from this heap. Eating it won't hurt you though... probably.");
         addWithYT(build, DDItems.COB_SALAD.get(), "Cob Salad", "Take a bite and try to pull the string as far as you can before snapping it");
         addWithYT(build, DDItems.TEARAMISU.get(), "Tearamisu", "A delicious treat that makes you feel full but doesn't really satiate much");
+        addWithYT(build, DDItems.PUTRESCE_BUCKET.get(), "Blight Bucket", "A liquid that attracts the undead and rot to those who enter it");
 
         //-------------------------ENTITIES-------------------------
         build.add("entity.dungeonsdelight.cleaver", "Cleaver");

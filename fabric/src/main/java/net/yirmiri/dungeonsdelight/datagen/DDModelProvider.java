@@ -14,6 +14,7 @@ import net.minecraft.data.models.blockstates.*;
 import net.minecraft.data.models.model.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.Property;
@@ -223,6 +224,7 @@ public class DDModelProvider extends FabricModelProvider {
         generator.generateFlatItem(DDItems.FOUL_FEAST.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(DDItems.COB_SALAD.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(DDItems.TEARAMISU.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(DDItems.PUTRESCE_BUCKET.get(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createColumn(BlockModelGenerators generator, Block block) {

@@ -3,7 +3,7 @@
   "container": "minecraft:bowl",
   "cookingtime": 400,
   "experience": 0.5,
-  "group": "hand_pie",
+  "group": "foul_feast",
   "ingredients": [
     {
       "tag": "dungeonsdelight:fleshes"

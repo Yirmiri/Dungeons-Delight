@@ -43,6 +43,7 @@ public class DDItems {
     public static final Supplier<Item> MUSIC_DISC_MALADY_B_SIDE = register("music_disc_malady_b_side", () -> new PublicRecordItem(13, DDSounds.MALADY_B.get(), DDProperties.ItemP.GENERIC_MONSTER_1, 396));
     public static final Supplier<Item> MUSIC_DISC_MACABRE = register("music_disc_macabre", () -> new PublicRecordItem(2, DDSounds.MACABRE.get(), DDProperties.ItemP.GENERIC_MONSTER_1, 193));
     public static final Supplier<Item> GLUTTONY_POTTERY_SHERD = register("gluttony_pottery_sherd", () -> new Item(DDProperties.ItemP.GENERIC));
+    public static final Supplier<Item> PUTRESCE_BUCKET = register("putresce_bucket", () -> new BucketItem(DDFluids.PUTRESCE_SOURCE.get(), DDProperties.ItemP.PUTRESCE_BUCKET));
 
     //COCKTAILS
     public static final Supplier<Item> POMACE = register("pomace", () -> new CocktailItem(0x943ab5, LeftoversEntity.LeftoversType.GENERIC, List.of(DDEffects.EXUDATION.get()), List.of(100), List.of(0), List.of(2400), 2, 0.2F, DDProperties.ItemP.MONSTER_COCKTAIL));

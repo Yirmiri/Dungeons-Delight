@@ -43,6 +43,7 @@ public class DDProperties {
         public static final BlockBehaviour.Properties SILVERFISH = BlockBehaviour.Properties.copy(Blocks.DIRT).mapColor(MapColor.COLOR_GRAY).sound(SoundType.FROGLIGHT);
         public static final BlockBehaviour.Properties SPIDER = BlockBehaviour.Properties.copy(Blocks.DIRT).mapColor(MapColor.COLOR_BLUE).sound(SoundType.FROGLIGHT);
         public static final BlockBehaviour.Properties CREEPERILLA = BlockBehaviour.Properties.copy(Blocks.DRIED_KELP_BLOCK).mapColor(MapColor.COLOR_LIGHT_GREEN);
+        public static final BlockBehaviour.Properties PUTRESCE = BlockBehaviour.Properties.copy(Blocks.LAVA);
 
         //CROPS
         public static final BlockBehaviour.Properties MONSTERRA = BlockBehaviour.Properties.copy(Blocks.FARMLAND).sound(SoundType.ROOTED_DIRT);
@@ -90,6 +91,7 @@ public class DDProperties {
         public static final Item.Properties GENERIC = new Item.Properties();
         public static final Item.Properties GENERIC_MONSTER = new Item.Properties().rarity(DDRarities.MONSTER);
         public static final Item.Properties GENERIC_MONSTER_1 = new Item.Properties().rarity(DDRarities.MONSTER).stacksTo(1);
+        public static final Item.Properties PUTRESCE_BUCKET = new Item.Properties().rarity(DDRarities.MONSTER).craftRemainder(Items.BUCKET).stacksTo(1);
         public static final Item.Properties GENERIC_LIVING = new Item.Properties().rarity(DDRarities.LIVING);
         public static final Item.Properties GENERIC_LIVING_1 = new Item.Properties().rarity(DDRarities.LIVING).stacksTo(1);
         public static final Item.Properties LOGO_ITEM = new Item.Properties().rarity(DDRarities.MONSTER)

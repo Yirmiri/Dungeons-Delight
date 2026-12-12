@@ -37,6 +37,7 @@ public class DungeonsDelight {
         DDCriteriaTriggers.load();
         DDStats.load();
         DDIntegration.load();
+        DDFluids.load();
     }
 
     //Does specific actions post-load due to loader limitations

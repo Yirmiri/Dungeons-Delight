@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.WoodType;
+import net.minecraft.world.level.material.FlowingFluid;
 import net.yirmiri.dungeonsdelight.DungeonsDelight;
 import net.yirmiri.dungeonsdelight.common.block.*;
 import net.yirmiri.dungeonsdelight.common.block.banquets.BanquetBlock;
@@ -75,7 +76,7 @@ public class DDBlocks {
     //MISC
     public static final Supplier<Block> ROTTEN_SPAWNER = registerBlock("rotten_spawner", () -> new Block(DDProperties.BlockP.SPAWNER), false);
     public static final Supplier<Block> GUNK = registerBlock("gunk", () -> new GunkBlock(DDProperties.BlockP.GUNK), false);
-    //public static final Supplier<Block> ENAMELED_GLASS = registerBlock("enameled_glass", () -> new EnameledGlassBlock(DDProperties.BlockP.ENAMELED_GLASS), false);
+    public static final Supplier<Block> PUTRESCE = registerBlock("putresce", () -> new PublicLiquidBlock((FlowingFluid) DDFluids.PUTRESCE_SOURCE.get(), DDProperties.BlockP.PUTRESCE), false);
 
     //BANQUETS
     public static final Supplier<Block> TELEPOTAGE_BLOCK = registerBlock("telepotage_block", () -> new TelepotageBlock(DDProperties.BlockP.TELEPOTAGE), false);

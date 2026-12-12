@@ -1,11 +1,14 @@
 package net.yirmiri.dungeonsdelight;
 
 import com.mojang.datafixers.util.Pair;
+import net.azurune.runiclib.RunicLib;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
+import net.fabricmc.fabric.api.client.render.fluid.v1.FluidRenderHandlerRegistry;
+import net.fabricmc.fabric.api.client.render.fluid.v1.SimpleFluidRenderHandler;
 import net.fabricmc.fabric.api.client.rendering.v1.ColorProviderRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
@@ -50,6 +53,11 @@ public class FabricDungeonsDelightClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         DungeonsDelightClient.init();
+
+        var handler = new SimpleFluidRenderHandler(RunicLib.customid(DungeonsDelight.MOD_ID, "block/putresce_flow"),
+                RunicLib.customid(DungeonsDelight.MOD_ID, "block/putresce_still"));
+        FluidRenderHandlerRegistry.INSTANCE.register(DDFluids.PUTRESCE_SOURCE.get(), handler);
+        FluidRenderHandlerRegistry.INSTANCE.register(DDFluids.FLOWING_PUTRESCE.get(), handler);
 
         registerBlockEntityRenderers();
         registerS2CPackets();
