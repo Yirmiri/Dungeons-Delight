@@ -77,7 +77,6 @@ public class DDItemModelGen extends ItemModelProvider {
         genericItem(DDItems.ROTBULB, DungeonsDelight.MOD_ID);
         genericItem(DDItems.GUNK, DungeonsDelight.MOD_ID);
         blockItem(DDBlocks.STAINED_SCRAP_BARS, DungeonsDelight.MOD_ID);
-        handheldItem(DDItems.SLICORICE, DungeonsDelight.MOD_ID);
         handheldItem(DDItems.COB_N_CANDY, DungeonsDelight.MOD_ID);
         genericItem(DDItems.BRINED_FLESH, DungeonsDelight.MOD_ID);
         genericItem(DDItems.GRITTY_FLESH, DungeonsDelight.MOD_ID);

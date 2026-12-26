@@ -2,6 +2,7 @@ package net.yirmiri.dungeonsdelight.common.util;
 
 import java.time.LocalDate;
 import java.time.Month;
+import java.util.Calendar;
 
 public class DDSeasonalEvents {
     public final boolean IS_APRIL_FOOLS;
@@ -20,5 +21,10 @@ public class DDSeasonalEvents {
 
     private boolean isHalloween(int day, Month month) {
         return month == Month.OCTOBER && day >= 22 || month == Month.NOVEMBER && day <= 4;
+    }
+
+    public static boolean isHolidays() {
+        return Calendar.getInstance().get(Calendar.MONTH) == Calendar.DECEMBER ||
+                (Calendar.getInstance().get(Calendar.MONTH) == Calendar.JANUARY && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) <= 15);
     }
 }

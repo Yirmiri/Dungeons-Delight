@@ -1,6 +1,6 @@
 package net.yirmiri.dungeonsdelight.common.util;
 
-import net.azurune.runiclib.core.register.RLMobEffects;
+import net.azurune.runiclib.core.register.RLEffects;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
@@ -305,7 +305,7 @@ public class DDProperties {
                 .effect(new MobEffectInstance(DDEffects.POUNCING, 900, 1), 1.0F).build();
 
         public static final FoodProperties MONSTER_MOUSSE = new FoodProperties.Builder().nutrition(7).saturationModifier(0.5F).alwaysEdible()
-                .effect(new MobEffectInstance(RLMobEffects.PERCEPTION, 1800, 0), 1.0F)
+                .effect(new MobEffectInstance(RLEffects.PERCEPTION, 1800, 0), 1.0F)
                 .effect(new MobEffectInstance(DDEffects.TENACITY, 3600, 0), 1.0F)
                 .effect(new MobEffectInstance(DDEffects.EXUDATION, 3600, 1), 1.0F).build();
 

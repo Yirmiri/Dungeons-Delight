@@ -1,6 +1,6 @@
 package net.yirmiri.dungeonsdelight.common.item.food;
 
-import net.azurune.runiclib.core.register.RLMobEffects;
+import net.azurune.runiclib.core.register.RLEffects;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
@@ -33,10 +33,10 @@ public class EchoRockCandyItem extends BiteableItem {
         if (!level.isClientSide && living instanceof Player player) {
             if (player.hasEffect(MobEffects.BLINDNESS)) {
                 player.removeEffect(MobEffects.BLINDNESS);
-                player.removeEffect(RLMobEffects.PERCEPTION);
+                player.removeEffect(RLEffects.PERCEPTION);
                 player.playSound(SoundEvents.ZOMBIE_VILLAGER_CURE, 0.5F, 1.0F);
             } else {
-                player.addEffect(new MobEffectInstance(RLMobEffects.PERCEPTION, 3600, 4));
+                player.addEffect(new MobEffectInstance(RLEffects.PERCEPTION, 3600, 4));
                 player.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 3600, 0));
             }
         }

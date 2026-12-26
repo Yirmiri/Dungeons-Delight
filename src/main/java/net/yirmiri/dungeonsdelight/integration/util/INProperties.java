@@ -1,6 +1,6 @@
 package net.yirmiri.dungeonsdelight.integration.util;
 
-import net.azurune.runiclib.core.register.RLMobEffects;
+import net.azurune.runiclib.core.register.RLEffects;
 import net.minecraft.util.Mth;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -95,7 +95,7 @@ public class INProperties {
                 .effect(new MobEffectInstance(DDEffects.SWIFT_STEP, 1200, 0), 1.0F).build();
 
         public static final FoodProperties LUTEFISK = new FoodProperties.Builder().nutrition(4).saturationModifier(0.4F)
-                .effect(new MobEffectInstance(RLMobEffects.WATER_WALKING, 1800, 0), 1.0F)
+                .effect(new MobEffectInstance(RLEffects.WATER_WALKING, 1800, 0), 1.0F)
                 .effect(new MobEffectInstance(MobEffects.BLINDNESS, 100, 0), 1.0F).build();
 
         public static final FoodProperties TOWER_BOREITO = new FoodProperties.Builder().nutrition(12).saturationModifier(1.2F)
@@ -104,19 +104,19 @@ public class INProperties {
         public static final FoodProperties AURORA_ICE_CREAM = new FoodProperties.Builder().nutrition(9).saturationModifier(0.5F)
                 .effect(new MobEffectInstance(ModEffects.COMFORT, 2400, 0), 1.0F)
                 .effect(new MobEffectInstance(MobEffects.NIGHT_VISION, 2400, 0), 1.0F)
-                .effect(new MobEffectInstance(RLMobEffects.PERCEPTION, 600, 0), 1.0F).build();
+                .effect(new MobEffectInstance(RLEffects.PERCEPTION, 600, 0), 1.0F).build();
 
         public static final FoodProperties BLAZING_BLOOD_SAUSAGE = new FoodProperties.Builder().nutrition(14).saturationModifier(0.9F)
                 .effect(new MobEffectInstance(DDEffects.BURROW_GUT, 4800, 0), 1.0F)
-                .effect(new MobEffectInstance(RLMobEffects.PYROMANIAC, 2400, 0), 1.0F).build();
+                .effect(new MobEffectInstance(RLEffects.LAVA_WALKING, 2400, 0), 1.0F).build();
 
         public static final FoodProperties ARCANE_CHILI = new FoodProperties.Builder().nutrition(7).saturationModifier(0.7F).alwaysEdible()
                 .effect(new MobEffectInstance(DDEffects.TENACITY, 12000, 0), 1.0F)
-                .effect(new MobEffectInstance(RLMobEffects.PYROMANIAC, 2400, 0), 1.0F).build();
+                .effect(new MobEffectInstance(RLEffects.LAVA_WALKING, 2400, 0), 1.0F).build();
 
         public static final FoodProperties HYDRA_FRICASSEE = new FoodProperties.Builder().nutrition(10).saturationModifier(1.0F)
                 .effect(new MobEffectInstance(DDEffects.VORACITY, 7200, 1), 1.0F)
-                .effect(new MobEffectInstance(RLMobEffects.PYROMANIAC, 2400, 0), 1.0F).build();
+                .effect(new MobEffectInstance(RLEffects.LAVA_WALKING, 2400, 0), 1.0F).build();
 
         public static final FoodProperties SWEETBREAD = new FoodProperties.Builder().nutrition(6).saturationModifier(0.8F).fast()
                 .effect(new MobEffectInstance(DDEffects.BURROW_GUT, 1200, 0), 1.0F).build();
@@ -135,7 +135,7 @@ public class INProperties {
                 .effect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 1200, 0), 1.0F).build();
 
         public static final FoodProperties TROLLBER_CHUTNEY = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).alwaysEdible()
-                .effect(new MobEffectInstance(RLMobEffects.PERCEPTION, 300, 0), 1.0F).build();
+                .effect(new MobEffectInstance(RLEffects.PERCEPTION, 300, 0), 1.0F).build();
     }
 
     //This is taken from Miner's Delight with permission to help with integration

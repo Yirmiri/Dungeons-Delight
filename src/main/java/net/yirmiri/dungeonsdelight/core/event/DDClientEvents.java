@@ -14,7 +14,9 @@ import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.renderer.blockentity.CampfireRenderer;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
+import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.PackLocationInfo;
 import net.minecraft.server.packs.PackSelectionConfig;
 import net.minecraft.server.packs.PackType;
@@ -48,6 +50,7 @@ import net.yirmiri.dungeonsdelight.common.entity.monster_yam.MonsterYamEntityRen
 import net.yirmiri.dungeonsdelight.common.entity.zombified_dryad.ZombifiedDryadRenderer;
 import net.yirmiri.dungeonsdelight.common.particle.EchoBlastParticle;
 import net.yirmiri.dungeonsdelight.common.particle.FlameEffectParticle;
+import net.yirmiri.dungeonsdelight.common.util.DDSeasonalEvents;
 import net.yirmiri.dungeonsdelight.core.init.DDBlockSetTypes;
 import net.yirmiri.dungeonsdelight.core.init.DDModelLayers;
 import net.yirmiri.dungeonsdelight.core.registry.*;
@@ -126,6 +129,9 @@ public class DDClientEvents {
     @SubscribeEvent
     public static void clientSetup(final FMLClientSetupEvent event) {
         Sheets.addWoodType(DDBlockSetTypes.WORMWOOD);
+
+        ItemProperties.register(DDItems.SLICORICE.get(), ResourceLocation.parse("holiday"),
+                (itemStack, clientWorld, livingEntity, seed) -> DDSeasonalEvents.isHolidays() ? 1.0F : 0.0F);
     }
 
     @SubscribeEvent

@@ -1,6 +1,6 @@
 package net.yirmiri.dungeonsdelight.common.item.food;
 
-import net.azurune.runiclib.core.register.RLMobEffects;
+import net.azurune.runiclib.core.register.RLEffects;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvent;
@@ -43,7 +43,7 @@ public class BloodyMaryItem extends DrinkableItem {
             } else {
                 player.removeEffect(DDEffects.ROTGUT);
             }
-            player.addEffect(new MobEffectInstance(RLMobEffects.BLEEDING, 140, 0));
+            player.addEffect(new MobEffectInstance(RLEffects.BLEEDING, 140, 0));
         }
         return stack;
     }
