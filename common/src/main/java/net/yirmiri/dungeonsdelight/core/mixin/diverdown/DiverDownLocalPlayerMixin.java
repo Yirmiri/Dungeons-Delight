@@ -15,7 +15,6 @@ public abstract class DiverDownLocalPlayerMixin extends DiverDownLivingEntityMix
     @Shadow public Input input;
 
     @Shadow protected abstract boolean hasEnoughFoodToStartSprinting();
-    @Shadow public abstract boolean isUnderWater();
 
     @Unique private boolean dungeonsdelight$lavaSwimmingLastFrame = false;
 

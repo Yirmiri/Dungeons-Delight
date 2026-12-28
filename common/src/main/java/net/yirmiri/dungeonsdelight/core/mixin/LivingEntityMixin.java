@@ -49,6 +49,9 @@ public abstract class LivingEntityMixin extends Entity {
     @Shadow public abstract long getLootTableSeed();
     @Shadow public abstract ItemStack getMainHandItem();
 
+    @Shadow
+    protected boolean jumping;
+
     public LivingEntityMixin(EntityType<?> entityType, Level level) {
         super(entityType, level);
     }

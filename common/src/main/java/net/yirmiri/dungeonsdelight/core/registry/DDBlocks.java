@@ -71,7 +71,7 @@ public class DDBlocks {
     public static final Supplier<Block> SOUL_PEPPER_BLOCK = registerBlock("soul_pepper_block", () -> new Block(DDProperties.BlockP.WORMWOOD), true);
     public static final Supplier<Block> SILVERFISH_ABDOMEN_BLOCK = registerBlock("silverfish_abdomen_block", () -> new Block(DDProperties.BlockP.WORMWOOD), true);
     public static final Supplier<Block> CREEPERILLA_BLOCK = registerBlock("creeperilla_block", () -> new Block(DDProperties.BlockP.CREEPERILLA), true);
-    public static final Supplier<Block> SPIDER_MEAT_BLOCK = registerBlock("spider_meat_block", () -> new Block(DDProperties.BlockP.SPIDER), true);
+    public static final Supplier<Block> SPIDER_MEAT_BLOCK = registerBlock("spider_meat_block", () -> new RotatedPillarBlock(DDProperties.BlockP.SPIDER), true);
 
     //MISC
     public static final Supplier<Block> ROTTEN_SPAWNER = registerBlock("rotten_spawner", () -> new Block(DDProperties.BlockP.SPAWNER), false);

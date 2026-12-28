@@ -33,6 +33,7 @@
     "client.BaseSpawnerClientMixin",
     "diverdown.DiverDownEntityMixin",
     "diverdown.DiverDownLivingEntityMixin",
+    "diverdown.DiverDownPlayerMixin",
     "enchanting.EnchantHelperMixin",
     "enchanting.EnchantmentMixin",
     "hollowing.CamelHollowMixin",
@@ -44,7 +45,6 @@
     "hollowing.VillagerHollowMixin"
   ],
   "client": [
-    "client.LocalPlayerMixin",
     "client.AbstractContainerScreenMixin",
     "client.EffectIconBackgroundInventoryMixin",
     "client.EffectIconBackgroundMixin",
@@ -53,6 +53,7 @@
     "client.ItemInHandMixin",
     "client.LevelRendererMixin",
     "client.LivingEntityRendererMixin",
+    "client.LocalPlayerMixin",
     "client.ScreenEffectRendererMixin",
     "client.SplashManagerMixin",
     "client.recipe_book.ClientRecipeBookMixin",

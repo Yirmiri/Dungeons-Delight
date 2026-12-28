@@ -37,7 +37,7 @@ public class PlayerMixin {
         ;
     }
 
-    @Inject(at = @At("HEAD"), method = "attack")
+    @Inject(method = "attack", at = @At("HEAD"))
     private void dungeonsdelight$attack(Entity target, CallbackInfo ci) {
         ItemStack mainhand = player.getMainHandItem();
         if (mainhand.is(DDItems.AMETHYST_ROCK_CANDY.get())) {

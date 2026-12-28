@@ -1,7 +1,16 @@
 {
   "variants": {
-    "": {
+    "axis=x": {
+      "model": "dungeonsdelight:block/spider_meat_block",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
       "model": "dungeonsdelight:block/spider_meat_block"
+    },
+    "axis=z": {
+      "model": "dungeonsdelight:block/spider_meat_block",
+      "x": 90
     }
   }
 }

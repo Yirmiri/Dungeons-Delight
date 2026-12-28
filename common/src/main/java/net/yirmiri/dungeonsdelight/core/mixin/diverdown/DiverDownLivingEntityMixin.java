@@ -5,15 +5,12 @@ import net.minecraft.tags.FluidTags;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.effect.MobEffect;
-import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.MoverType;
-import net.minecraft.world.entity.animal.FlyingAnimal;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.phys.Vec3;
 import net.yirmiri.dungeonsdelight.common.util.data.DiverDownData;
+import net.yirmiri.dungeonsdelight.common.util.misc.DDMixinUtil;
 import net.yirmiri.dungeonsdelight.core.registry.DDEffects;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -61,58 +58,55 @@ public abstract class DiverDownLivingEntityMixin extends DiverDownEntityMixin {
 
     @Inject(
             method = "travel",
-            at = @At(
-                    value = "INVOKE",
-                    target = "Lnet/minecraft/world/level/Level;getFluidState(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/material/FluidState;",
-                    ordinal = 0,
-                    shift = At.Shift.AFTER
-            ),
+            at = @At("HEAD"),
             cancellable = true
     )
     // LivingEntity instance, Operation<Boolean> original, @Local(ordinal = 0) FluidState fluidstate, @Local(argsOnly = true, ordinal = 0) Vec3 travelVector
-    private void dungeonsdelight$lavaTravel(Vec3 travelVector, CallbackInfo ci)
-    {
-        FluidState fluidstate = this.level().getFluidState(this.blockPosition());
-        LivingEntity me = (LivingEntity)(Object)this;
-
-        if (this.isInLava() && DiverDownData.isLavaSwimming(me) && this.isAffectedByFluids() && !this.canStandOnFluid(fluidstate)) {
-            double d0 = 0.08;
-            boolean flag = this.getDeltaMovement().y <= 0.0;
-            if (flag && this.hasEffect(MobEffects.SLOW_FALLING)) d0 = 0.01;
-
-            double d9 = this.getY();
-            float f4 = this.isSprinting() ? 0.9F : 0.8F;
-            float f5 = 0.02F;
-
-            float f6 = (float) EnchantmentHelper.getDepthStrider(me);
-            if (f6 > 1.0F) f6 = 1.0F;
-
-            if (!this.onGround()) f6 *= 0.5F;
-
-            if (f6 > 0.0F) {
-                f4 += (0.54600006F - f4) * f6 / 3.0F;
-                f5 += (this.getSpeed() - f5) * f6 / 3.0F;
-            }
-
-            this.moveRelative(f5, travelVector);
-            this.move(MoverType.SELF, this.getDeltaMovement());
-            Vec3 vec36 = this.getDeltaMovement();
-            if (this.horizontalCollision && this.onClimbable()) {
-                vec36 = new Vec3(vec36.x, 0.2, vec36.z);
-            }
-
-            this.setDeltaMovement(vec36.multiply(f4, 0.800000011920929, f4));
-            Vec3 vec32 = this.getFluidFallingAdjustedMovement(d0, flag, this.getDeltaMovement());
-            this.setDeltaMovement(vec32);
-            if (this.horizontalCollision && this.isFree(vec32.x, vec32.y + 0.6000000238418579 - this.getY() + d9, vec32.z)) {
-                this.setDeltaMovement(vec32.x, 0.30000001192092896, vec32.z);
-            }
-
-            // This has to be calculated here since the rest of the loop is getting returned early
-            me.calculateEntityAnimation(me instanceof FlyingAnimal);
-
-            ci.cancel();
+    private void dungeonsdelight$lavaTravel(Vec3 travelVector, CallbackInfo ci) {
+        if (this.isControlledByLocalInstance()) {
+            DDMixinUtil.divdowntest((LivingEntity)(Object)this, travelVector, this.isAffectedByFluids(), ci);
         }
+        //FluidState fluidstate = this.level().getFluidState(this.blockPosition());
+        //LivingEntity me = (LivingEntity)(Object)this;
+//
+        //if (this.isInLava() && DiverDownData.isLavaSwimming(me) && this.isAffectedByFluids() && !this.canStandOnFluid(fluidstate)) {
+        //    double d0 = 0.08;
+        //    boolean flag = this.getDeltaMovement().y <= 0.0;
+        //    if (flag && this.hasEffect(MobEffects.SLOW_FALLING)) d0 = 0.01;
+//
+        //    double d9 = this.getY();
+        //    float f4 = this.isSprinting() ? 0.9F : 0.8F;
+        //    float f5 = 0.02F;
+//
+        //    float f6 = (float) EnchantmentHelper.getDepthStrider(me);
+        //    if (f6 > 1.0F) f6 = 1.0F;
+//
+        //    if (!this.onGround()) f6 *= 0.5F;
+//
+        //    if (f6 > 0.0F) {
+        //        f4 += (0.54600006F - f4) * f6 / 3.0F;
+        //        f5 += (this.getSpeed() - f5) * f6 / 3.0F;
+        //    }
+//
+        //    this.moveRelative(f5, travelVector);
+        //    this.move(MoverType.SELF, this.getDeltaMovement());
+        //    Vec3 vec36 = this.getDeltaMovement();
+        //    if (this.horizontalCollision && this.onClimbable()) {
+        //        vec36 = new Vec3(vec36.x, 0.2, vec36.z);
+        //    }
+//
+        //    this.setDeltaMovement(vec36.multiply(f4, 0.800000011920929, f4));
+        //    Vec3 vec32 = this.getFluidFallingAdjustedMovement(d0, flag, this.getDeltaMovement());
+        //    this.setDeltaMovement(vec32);
+        //    if (this.horizontalCollision && this.isFree(vec32.x, vec32.y + 0.6000000238418579 - this.getY() + d9, vec32.z)) {
+        //        this.setDeltaMovement(vec32.x, 0.30000001192092896, vec32.z);
+        //    }
+//
+        //    // This has to be calculated here since the rest of the loop is getting returned early
+        //    me.calculateEntityAnimation(me instanceof FlyingAnimal);
+//
+        //    ci.cancel();
+        //}
     }
 
     @Inject(method = "hurt", at = @At("HEAD"), cancellable = true)

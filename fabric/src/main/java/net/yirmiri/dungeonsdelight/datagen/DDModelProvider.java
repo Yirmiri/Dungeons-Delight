@@ -134,8 +134,9 @@ public class DDModelProvider extends FabricModelProvider {
         createColumn(generator, DDBlocks.MANALLIUM_BLOCK.get());
         createColumn(generator, DDBlocks.BLEET_BLOCK.get());
         createColumn(generator, DDBlocks.ROTBULB_BLOCK.get());
-        createColumn(generator, DDBlocks.SPIDER_MEAT_BLOCK.get());
         createColumn(generator, DDBlocks.SOUL_PEPPER_BLOCK.get());
+
+        generator.createAxisAlignedPillarBlock(DDBlocks.SPIDER_MEAT_BLOCK.get(), TexturedModel.COLUMN);
 
         autogenerate(generator);
     }
