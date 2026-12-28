@@ -43,7 +43,7 @@ public class DDProperties {
         public static final BlockBehaviour.Properties SILVERFISH = BlockBehaviour.Properties.copy(Blocks.DIRT).mapColor(MapColor.COLOR_GRAY).sound(SoundType.FROGLIGHT);
         public static final BlockBehaviour.Properties SPIDER = BlockBehaviour.Properties.copy(Blocks.DIRT).mapColor(MapColor.COLOR_BLUE).sound(SoundType.FROGLIGHT);
         public static final BlockBehaviour.Properties CREEPERILLA = BlockBehaviour.Properties.copy(Blocks.DRIED_KELP_BLOCK).mapColor(MapColor.COLOR_LIGHT_GREEN);
-        public static final BlockBehaviour.Properties PUTRESCE = BlockBehaviour.Properties.copy(Blocks.LAVA);
+        public static final BlockBehaviour.Properties PUTRESCE = BlockBehaviour.Properties.copy(Blocks.WATER);
 
         //CROPS
         public static final BlockBehaviour.Properties MONSTERRA = BlockBehaviour.Properties.copy(Blocks.FARMLAND).sound(SoundType.ROOTED_DIRT);
