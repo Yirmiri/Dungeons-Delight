@@ -31,9 +31,6 @@
     "ZombieMixin",
     "ZombieVillagerMixin",
     "client.BaseSpawnerClientMixin",
-    "diverdown.DiverDownEntityMixin",
-    "diverdown.DiverDownLivingEntityMixin",
-    "diverdown.DiverDownPlayerMixin",
     "enchanting.EnchantHelperMixin",
     "enchanting.EnchantmentMixin",
     "hollowing.CamelHollowMixin",
@@ -62,8 +59,7 @@
     "client.recipe_book.RecipeBookCategoriesMixin",
     "client.recipe_book.RecipeBookComponentMixin",
     "client.recipe_book.RecipeBookPageMixin",
-    "client.recipe_book.RecipeButtonMixin",
-    "diverdown.DiverDownLocalPlayerMixin"
+    "client.recipe_book.RecipeButtonMixin"
   ],
   "server": [
   ],

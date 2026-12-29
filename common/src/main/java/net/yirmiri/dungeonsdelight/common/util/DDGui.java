@@ -7,7 +7,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Player;
 import net.yirmiri.dungeonsdelight.DungeonsDelight;
-import net.yirmiri.dungeonsdelight.common.util.data.DiverDownData;
 import net.yirmiri.dungeonsdelight.core.registry.DDEffects;
 
 public class DDGui {
@@ -26,8 +25,8 @@ public class DDGui {
 
             if (playerAir < maxAir) yoff -= 10;
 
-            int maxflame = DiverDownData.MAX_CHARGE;
-            int curfl = Math.min(((DiverDownData)player).getCharge(), maxflame);
+            int maxflame = 0;//DiverDownData.MAX_CHARGE;
+            int curfl = 0;//Math.min(((DiverDownData)player).getCharge(), maxflame);
 
             if (player.hasEffect(DDEffects.DIVER_DOWN.get()) && (player.isInLava() || curfl < maxflame)) {
                 yoff -= heartrows * 10;
