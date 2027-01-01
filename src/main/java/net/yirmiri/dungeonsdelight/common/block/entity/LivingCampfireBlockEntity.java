@@ -33,6 +33,7 @@ public class LivingCampfireBlockEntity extends CampfireBlockEntity {
 
     @Override
     public void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
+        super.saveAdditional(tag, registries);
         tag.putInt("StoredExperience", storedExperience);
     }
 

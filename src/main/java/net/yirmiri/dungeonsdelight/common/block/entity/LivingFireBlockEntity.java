@@ -32,6 +32,7 @@ public class LivingFireBlockEntity extends BlockEntity {
 
     @Override
     public void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
+        super.saveAdditional(tag, registries);
         tag.putInt("StoredExperience", storedExperience);
     }
 
